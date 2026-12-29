@@ -38,7 +38,7 @@ export const MODELS: ModelConfig[] = [
     provider: 'openai',
     contextWindow: 128000,
     endpointEnv: 'VITE_OPENAI_URL',
-    apiModel: 'gpt-flagship',
+    apiModel: 'openai/gpt-6.3-astra',
     needsKey: true,
   },
   {
@@ -48,7 +48,7 @@ export const MODELS: ModelConfig[] = [
     provider: 'anthropic',
     contextWindow: 200000,
     endpointEnv: 'VITE_ANTHROPIC_URL',
-    apiModel: 'claude-reasoning',
+    apiModel: 'anthtopic/claude-opus-5.6',
     needsKey: true,
   },
   {
@@ -58,7 +58,7 @@ export const MODELS: ModelConfig[] = [
     provider: 'google',
     contextWindow: 1000000,
     endpointEnv: 'VITE_GEMINI_URL',
-    apiModel: 'gemini-multimodal',
+    apiModel: 'google/gemini-helium',
     needsKey: true,
   },
   {
@@ -68,7 +68,7 @@ export const MODELS: ModelConfig[] = [
     provider: 'xai',
     contextWindow: 131072,
     endpointEnv: 'VITE_XAI_URL',
-    apiModel: 'grok-realtime',
+    apiModel: 'x-ai/grok-4.7',
     needsKey: true,
   },
   {
@@ -78,7 +78,7 @@ export const MODELS: ModelConfig[] = [
     provider: 'deepseek',
     contextWindow: 64000,
     endpointEnv: 'VITE_DEEPSEEK_URL',
-    apiModel: 'deepseek-coder',
+    apiModel: 'deepseek/deepseek-v4.1-flash-1214',
     needsKey: true,
   },
   {
